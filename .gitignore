@@ -1,2 +1,10 @@
 node_modules/
 dist/
+# Exclude large seed files
+database/seed_1m_patterns.sql
+database/seed_bulk_patterns.sql
+
+# Exclude binary database files
+*.db
+*.backup
+*.backup.*
